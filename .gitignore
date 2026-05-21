@@ -1,0 +1,18 @@
+# Generated PDFs
+invoices/
+*.pdf
+
+# Excel Demo Data
+*.xlsx
+
+# Environments
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# IDE files
+.idea/
+.vscode/
